@@ -1,0 +1,367 @@
+@import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css);
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: black;
+}
+html {
+  scroll-behavior: smooth;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  cursor: pointer;
+}
+
+/* sect 1 */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 55px;
+  position: fixed;
+  width: 95%;
+  background-color: black;
+}
+
+nav li {
+  list-style: none;
+  margin: 25px;
+  /* position: fixed;
+  width: 100%; */
+}
+
+ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.logo img {
+  width: 60px;
+  height: 40px;
+}
+
+.menu {
+  color: white;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.cont {
+  background-color: brown;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px;
+}
+.cont :hover {
+  color: white;
+}
+
+nav a:hover {
+  color: brown;
+  text-decoration: underline;
+}
+
+/* sect 2 */
+.welcome-sect {
+  color: white;
+  padding: 200px 250px;
+}
+
+.hey {
+  font-size: 18px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.cryp {
+  color: brown;
+}
+
+.welcome-sect h1 {
+  font-size: 50px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 700;
+  padding-top: 10px;
+  padding-bottom: 30px;
+  line-height: 1.3;
+}
+.wel {
+  font-size: 17px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  line-height: 1.7;
+}
+
+.hire {
+  background-color: brown;
+  color: white;
+  margin: 15px;
+  padding: 10px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 150px;
+  border: none;
+  border-radius: 5px;
+}
+
+.about-btn {
+  background-color: rgba(255, 255, 255, 0.986);
+  color: brown;
+  margin: 15px;
+  padding: 10px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 150px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* sect 3 */
+.list-box {
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgba(128, 128, 128, 0.233);
+  padding: 70px;
+}
+.list {
+  font-size: 20px;
+}
+
+.dig {
+  font-size: 50px;
+  font-family: Arial, Helvetica, sans-serifS;
+  font-weight: 700;
+}
+
+/* sect 4 */
+
+.about-box {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 45px;
+}
+
+.abt {
+  color: white;
+  padding-right: 170px;
+  font-size: 22px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 100;
+  line-height: 1.8;
+}
+
+.abt p {
+  padding-bottom: 25px;
+}
+
+.abt h1 {
+  font-size: 28px;
+  padding-top: 15px;
+}
+
+.abt-img img {
+  width: 550px;
+  height: 600px;
+  border-radius: 18px;
+}
+.bout {
+  background-color: whitesmoke;
+  color: black;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  width: 130px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.but {
+  word-spacing: 10px;
+}
+.but :hover {
+  background-color: rgba(165, 42, 42, 0.473);
+}
+
+.tel {
+  background-color: brown;
+  color: white;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  width: 150px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.twi {
+  background-color: brown;
+  color: white;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  width: 150px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* sect 5 */
+
+.exper-sect {
+  padding: 70px 50px;
+}
+
+.exper {
+  color: white;
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 15px;
+  padding-top: 20px;
+}
+
+.expert {
+  background-color: whitesmoke;
+  color: black;
+  margin: 15px;
+  padding: 10px;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 150px;
+  border: none;
+  border-radius: 5px;
+}
+
+.areas-cont {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.areas {
+  padding: 45px;
+  background-color: rgba(128, 128, 128, 0.233);
+  margin: 15px;
+  border-radius: 25px;
+  flex-basis: 22%;
+}
+
+.areas-cont :hover {
+  background-color: brown;
+}
+.areas h2 {
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 15px;
+}
+
+.areas p {
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.3;
+}
+.areas-icon {
+  font-size: 70px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  color: brown;
+  padding-bottom: 15px;
+}
+
+.areas-icon :hover {
+  color: white;
+}
+
+/* sect 6 */
+
+footer {
+  background-color: rgba(165, 42, 42, 0.438);
+  color: white;
+  padding: 70px 50px;
+}
+
+.get-box {
+  display: flex;
+  justify-content: space-between;
+}
+
+.me-btn {
+  background-color: whitesmoke;
+  color: black;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  width: 150px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.get h2 {
+  font-size: 34px;
+  padding-bottom: 20px;
+  padding-top: 50px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.get p {
+  line-height: 1.8;
+  font-size: 22px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.form {
+  padding-left: 150px;
+}
+
+form input,
+form textarea {
+  color: inherit;
+  background-color: transparent;
+  border: 2px solid whitesmoke;
+  border-radius: 5px;
+}
+::placeholder {
+  font-size: 18px;
+  color: rgba(245, 245, 245, 0.4);
+}
+input {
+  padding: 15px;
+  margin: 10px;
+  width: 250px;
+}
+.text ::placeholder {
+  font-size: 22px;
+  padding: 15px;
+}
+.text {
+  padding-top: 20px;
+  padding-bottom: 25px;
+}
+
+.send {
+  background-color: whitesmoke;
+  color: rgba(165, 42, 42, 0.7);
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 8px;
+  width: 120px;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.last {
+  background-color: rgba(128, 128, 128, 0.171);
+  color: white;
+  padding: 40px;
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  place-items: center;
+}
